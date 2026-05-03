@@ -8,7 +8,9 @@ PIML 기초 데이터: 물리적 특성을 고려한 머신러닝(Physics-Inform
 Python 환경에서 필요한 라이브러리를 설치합니다:
 pip install -r requirements.txt
 대시보드를 실행합니다:
-streamlit run app.py
+
+/AnaL_Coffee_Roasting.py
+
 데이터 입력 가이드
 CSV 파일 형식으로 업로드해야 합니다.
 Time, Temp(C), Notes 열이 포함되어야 합니다.
